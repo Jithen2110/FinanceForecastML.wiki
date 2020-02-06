@@ -1,0 +1,1 @@
+Predict the future profit for any sector industry.
